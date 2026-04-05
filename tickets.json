@@ -1,0 +1,22 @@
+{
+  "1484489782859141322": {
+    "panel_channel_id": 1484490542573420594,
+    "log_channel_id": 0,
+    "category_ids": {
+      "game_support": 1490206597908140074,
+      "server_support": 1490206602748231791,
+      "role_request": 1490206603876765697
+    },
+    "tickets": {}
+  },
+  "1489038047109709826": {
+    "panel_channel_id": 1490093472143773827,
+    "log_channel_id": 0,
+    "category_ids": {
+      "game_support": 1490206908647215267,
+      "server_support": 1490206909695922341,
+      "role_request": 1490206910572531815
+    },
+    "tickets": {}
+  }
+}

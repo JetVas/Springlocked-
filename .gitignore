@@ -1,0 +1,9 @@
+.env
+__pycache__/
+*.pyc
+warns.json
+ip_enforcement.json
+command_usage.log
+.springlocked_bot.lock
+bot.log
+bot_error.log

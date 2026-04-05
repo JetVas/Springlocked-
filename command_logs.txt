@@ -1,0 +1,19 @@
+[2026-04-04T21:44:55.269869] [prefix] rydsinji (673608574001217539) @ Springlocked!/│👮│┋🤖・staff-cmds -> commands args=[] kw={}
+[2026-04-04T21:46:16.367164] [prefix] rydsinji (673608574001217539) @ Springlocked!/│👮│┋🤖・staff-cmds -> commands args=[] kw={}
+[2026-04-04T21:47:15.843586] [prefix] rydsinji (673608574001217539) @ Springlocked!/│👮│┋🤖・staff-cmds -> staffpanel args=[] kw={}
+[2026-04-04T21:50:24.461107] [prefix] rydsinji (673608574001217539) @ Springlocked!/│👮│┋🤖・staff-cmds -> commands args=[] kw={}
+[2026-04-04T21:50:43.225388] [prefix] rydsinji (673608574001217539) @ Springlocked!/│👮│┋🤖・staff-cmds -> staffpanel args=[] kw={}
+[2026-04-04T21:52:04.970090] [prefix] rydsinji (673608574001217539) @ Springlocked!/│👮│┋🤖・staff-cmds -> commands args=[] kw={}
+[2026-04-04T21:52:21.084124] [prefix] rydsinji (673608574001217539) @ Springlocked!/│👮│┋🤖・staff-cmds -> staffpanel args=[] kw={}
+[2026-04-05T04:28:08.468608] [prefix] rydsinji (673608574001217539) @ Springlocked! Bot Log/read-only-bot-token -> commands args=[] kw={}
+[2026-04-05T04:28:59.372849] [prefix] rydsinji (673608574001217539) @ Springlocked! Bot Log/read-only-bot-token -> settickets args=[None] kw={}
+[2026-04-05T04:30:13.394145] [prefix] rydsinji (673608574001217539) @ Springlocked!/│👮│┋🤖・staff-cmds -> settickets args=[None] kw={}
+[2026-04-05T04:35:11.876694] [prefix] rydsinji (673608574001217539) @ Springlocked! Bot Log/bot-logs -> commands args=[] kw={}
+[2026-04-05T04:35:30.514378] [prefix] rydsinji (673608574001217539) @ Springlocked! Bot Log/bot-logs -> tickettranscript args=[] kw={}
+[2026-04-05T04:43:12.954478] [prefix] rydsinji (673608574001217539) @ Springlocked! Bot Log/bot-logs -> banslist args=[] kw={}
+[2026-04-05T04:54:43.568085] [prefix] rydsinji (673608574001217539) @ Springlocked! Bot Log/bot-logs -> commands args=[] kw={}
+[2026-04-05T04:55:36.146420] [prefix] rydsinji (673608574001217539) @ Springlocked! Bot Log/bot-logs -> banslist args=[] kw={}
+[2026-04-05T05:37:27.335605] [prefix] rydsinji (673608574001217539) @ Qubix Games Bot Log/read-only-bot-token -> commands args=[] kw={}
+[2026-04-05T05:37:39.637206] [prefix] rydsinji (673608574001217539) @ Qubix Games Bot Log/read-only-bot-token -> setverification args=[] kw={}
+[2026-04-05T05:44:00.695342] [prefix] rydsinji (673608574001217539) @ Qubix Games Bot Log/read-only-bot-token -> banslist args=[] kw={}
+[2026-04-05T09:52:49.884992] [prefix] rydsinji (673608574001217539) @ Qubix Games Bot Log/read-only-bot-token -> restartbot args=[] kw={}
